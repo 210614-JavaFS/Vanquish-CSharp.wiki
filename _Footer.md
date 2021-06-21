@@ -1,1 +1,1 @@
-In retrospect, my blocker was using git-hub to import my work to the remote repository, and using git-hub in general- Darnell Bryant
+I enjoyed doing this project. I would have liked for each of us to do more technical work though. - Mohd Hassan

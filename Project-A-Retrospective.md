@@ -7,4 +7,4 @@ The project went well overall once we divide the work among ourselves each of us
 
 -The project is fairly easy, only issue is to divide workload. wanna do more.  - Ling Zeng <br> 
 
-I enjoyed doing this project. I would have liked for each of us to do more technical work though. - Mohd Hassan <br>
+I enjoyed doing this project. I would have liked for each of us to do more technical work on our own though. - Mohd Hassan <br>

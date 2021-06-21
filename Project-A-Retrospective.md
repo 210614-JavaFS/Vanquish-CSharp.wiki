@@ -6,3 +6,5 @@ The project went well overall once we divide the work among ourselves each of us
 -Good Job overall, learned key points from other teams for example details the environment and language used in the project. Some graphical details in slides, and rotate screen sharing between team members. - Munib Khan <br>
 
 -The project is fairly easy, only issue is to divide workload. wanna do more.  - Ling Zeng <br> 
+
+I enjoyed doing this project. I would have liked for each of us to do more technical work though. - Mohd Hassan <br>

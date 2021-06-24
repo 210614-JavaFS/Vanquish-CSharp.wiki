@@ -4,7 +4,7 @@ Notes are [here](https://github.com/210614-JavaFS/Vanquish-CSharp/wiki/Week-A)
 
 ProjA Retro [here](https://github.com/210614-JavaFS/Vanquish-CSharp/wiki/Project-A-Retrospective)
 
-ProjB Stuff [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/StandUp-06-22)
+ProjB Retro [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki)
 
 
 

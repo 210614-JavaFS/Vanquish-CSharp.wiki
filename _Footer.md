@@ -1,1 +1,1 @@
- 
+While I was working in my project a have more challenge due with health issues than the project by itself. I understand the project ws not easier to develop but If I had more time to work on it. I am sure I would do better than this!  

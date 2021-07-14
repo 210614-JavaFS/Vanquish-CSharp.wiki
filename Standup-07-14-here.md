@@ -6,6 +6,6 @@ Billy Toledo -
 
 Raquel Moura - 
 
-Ling Ge Zeng- 
+Ling Ge Zeng- finished the project. prepared the presentation slide. no blockers.
 
 Munib Khan -  07/13

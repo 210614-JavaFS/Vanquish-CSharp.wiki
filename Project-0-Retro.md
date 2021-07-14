@@ -8,6 +8,6 @@ munib-
 
 Ling- 
 
-Hassan - 
+Hassan - I achieved the initial output to identify the different agents in the banking environment. I wish I had more time to fix the bug and errors on the following sequences. There are much improvements needed.
 
-Jack- Finished project with core features. Missing some fallback scenarios check with user input validation. An improvement on the features would be allowing the employee/admin to set the checking/savings status instead of straight up deleting the account. 
+Jack- 

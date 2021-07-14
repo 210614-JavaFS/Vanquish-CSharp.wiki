@@ -2,7 +2,7 @@ Jack Phan - I've finished my core features. JUnit was only blocker. JUnit only h
 
 Mohd Hassan - Discussed our project completion with team mates. Time is the major blocker.
 
-Billy Toledo - 
+Billy Toledo - Finish most features of the project. Blocker JUnit
 
 Raquel Moura - 
 

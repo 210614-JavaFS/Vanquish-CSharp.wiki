@@ -1,6 +1,6 @@
 #Achievement and Improvement
 
-Billy- 
+Billy- In this project we all use the technologies we learn so far but I saw issues that I can improve upon. Such as table relations and improve methods of my application and more importantly work on JUnit testing. The major issue in application is that its slow but I know why. 
 
 Raquel- 
 

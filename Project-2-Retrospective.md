@@ -2,7 +2,7 @@ Jack Phan - We need to communicate more. More puling and merging to stay in sync
 
 Loue Estimar - Thought the project went well. Wanted to do more on the project. Fixed performance issues.
 
-Billy Toledo - Thought it could have gone better. Implement a lot of new technologies. Want to learn more about the front end. Spring ORM makes it easier to work on the back end. Thought we had the best demo.
+Billy Toledo - Thought it could have gone better. Implement a lot of new technologies. Want to learn more about the front end. Spring ORM makes it easier to work on the back end. Thought we had the one of the betters demo. Planning on going back to replace Native Sql with Hql. 
 
 Ling Ge Zeng- More comfortable working on the back end and the controllers. Typescript is an issue.
 
